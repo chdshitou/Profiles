@@ -1,5 +1,9 @@
 # > Home
 DOMAIN-SUFFIX,xiaoyumao.fun,DIRECT
+# > work
+DOMAIN-SUFFIX,vdi.crrczelc.com.cn,DIRECT
+# > apple
+DOMAIN-SUFFIX,dl.macked.site,DIRECT
 # > Steam
 DOMAIN-SUFFIX,cm.steampowered.com,DIRECT
 DOMAIN-SUFFIX,steamserver.net,DIRECT
