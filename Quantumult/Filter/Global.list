@@ -1,5 +1,10 @@
-# > Fanart
-DOMAIN-SUFFIX,assets.fanart.tv,Proxy
+# > movie
+DOMAIN-SUFFIX,fanart.tv,Proxy
+DOMAIN-SUFFIX,image.tmdb.org,Proxy
+DOMAIN-SUFFIX,coverartarchive.org,Proxy
+DOMAIN-SUFFIX,eventartarchive.org,Proxy
+DOMAIN-SUFFIX,artworks.thetvdb.com,Proxy
+DOMAIN-SUFFIX,musicbrainz.org,Proxy
 # > Private Tracker
 DOMAIN-SUFFIX,u2.dmhy.org,Proxy
 DOMAIN-SUFFIX,hdbits.org,Proxy
@@ -8,3 +13,6 @@ DOMAIN-SUFFIX,avistaz.to,Proxy
 DOMAIN-SUFFIX,star-space.net,Proxy
 # > AI
 DOMAIN-SUFFIX,workbuddy.ai,Proxy
+# > apple
+DOMAIN-SUFFIX,appstorrent.ru,Proxy
+DOMAIN-SUFFIX,jsdelivr.net,Proxy
